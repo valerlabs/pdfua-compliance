@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Valer Labs | Offline PDF/UA Compliance Desk</title>
+  <meta
+    name="description"
+    content="Offline PDF/UA-1 (ISO 14289-1) and WCAG 2.1 AA document remediation verified by veraPDF 1.30.4 on air-gapped local hardware."
+  />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@500;600;700&amp;display=swap"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-lockup">
+        <span class="brand-name">Valer Labs</span>
+        <span class="brand-desk">PDF/UA Compliance Desk</span>
+      </a>
+
+      <div class="header-actions">
+        <nav aria-label="Primary navigation">
+          <ul class="nav-list">
+            <li><a class="nav-link" href="#verification">Verification</a></li>
+            <li><a class="nav-link" href="#standards">Standards</a></li>
+            <li><a class="nav-link" href="#pricing">Pricing</a></li>
+            <li>
+              <a
+                class="nav-link"
+                href="https://github.com/valerlabs/pdfua-audit"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Free Audit Tool
+              </a>
+            </li>
+          </ul>
+        </nav>
+
+        <a
+          class="btn-primary btn-compact"
+          href="https://buy.stripe.com/14AeVegpL3nL1t1cyPeAg01"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Order 20-Page Pack
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- First Fold: Split Value Proposition & veraPDF 1.30.4 Verification Diff -->
+    <section class="hero-section" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1 id="hero-heading" class="hero-title">
+            Offline PDF/UA remediation verified by veraPDF.
+          </h1>
+          <p class="hero-lead">
+            Local ISO 14289-1 and WCAG 2.1 AA remediation, zero cloud AI uploads.
+          </p>
+
+          <div class="hero-cta-group">
+            <a
+              class="btn-primary"
+              href="https://buy.stripe.com/14AeVegpL3nL1t1cyPeAg01"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Start 20-Page Pack ($150)
+            </a>
+            <a
+              class="btn-secondary"
+              href="mailto:work@valerlabs.com?subject=Free%201-Page%20PDF/UA%20Test%20Remediation"
+            >
+              Request Free 1-Page Test
+            </a>
+          </div>
+
+          <p class="hero-microcopy">
+            One-time Stripe checkout (Visa, Mastercard, major wallets). Official veraPDF 1.30.4
+            pass report included. 14-day full refund if validation fails.
+          </p>
+        </div>
+
+        <div class="audit-sheet" aria-label="veraPDF 1.30.4 before and after validation record">
+          <div class="audit-sheet-bar">
+            <span class="audit-sheet-title">veraPDF 1.30.4 Validation Record</span>
+            <div class="diff-controls" role="group" aria-label="Validation comparison view">
+              <button
+                type="button"
+                class="diff-tab"
+                data-diff-view="split"
+                aria-pressed="true"
+              >
+                Compare
+              </button>
+              <button
+                type="button"
+                class="diff-tab"
+                data-diff-view="before"
+                aria-pressed="false"
+              >
+                Before
+              </button>
+              <button
+                type="button"
+                class="diff-tab"
+                data-diff-view="after"
+                aria-pressed="false"
+              >
+                After
+              </button>
+            </div>
+          </div>
+
+          <div class="audit-diff-grid" id="audit-diff-grid">
+            <div class="audit-pane audit-pane-before" id="pane-before">
+              <div class="status-strip status-strip-fail">
+                <span>Before Remediation</span>
+                <span>ISO 14289-1: Failed (7 rules)</span>
+              </div>
+              <ul class="rule-list">
+                <li class="rule-row">
+                  <span class="rule-code">7.1-1</span>
+                  <span class="rule-desc">Missing StructTreeRoot</span>
+                </li>
+                <li class="rule-row">
+                  <span class="rule-code">7.21.4.1-1</span>
+                  <span class="rule-desc">Unembedded font</span>
+                </li>
+                <li class="rule-row">
+                  <span class="rule-code">7.2-1</span>
+                  <span class="rule-desc">Missing document Lang</span>
+                </li>
+                <li class="rule-row">
+                  <span class="rule-code">7.1-3</span>
+                  <span class="rule-desc">Untagged page content</span>
+                </li>
+                <li class="rule-row">
+                  <span class="rule-code">5-1</span>
+                  <span class="rule-desc">Missing PDF/UA XMP identifier</span>
+                </li>
+                <li class="rule-row">
+                  <span class="rule-code">7.1-10</span>
+                  <span class="rule-desc">Missing DisplayDocTitle</span>
+                </li>
+                <li class="rule-row">
+                  <span class="rule-code">7.21.3.2-1</span>
+                  <span class="rule-desc">Missing CIDToGIDMap</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="audit-pane audit-pane-after" id="pane-after">
+              <div class="status-strip status-strip-pass">
+                <span>After Remediation</span>
+                <span>ISO 14289-1: Passed (106 / 106 rules)</span>
+              </div>
+              <dl class="pass-metrics">
+                <div class="metric-row">
+                  <dt class="metric-key">Passed Rules</dt>
+                  <dd class="metric-val metric-val-pass">106</dd>
+                </div>
+                <div class="metric-row">
+                  <dt class="metric-key">Failed Rules</dt>
+                  <dd class="metric-val metric-val-pass">0</dd>
+                </div>
+                <div class="metric-row">
+                  <dt class="metric-key">Passed Checks</dt>
+                  <dd class="metric-val metric-val-pass">381</dd>
+                </div>
+                <div class="metric-row">
+                  <dt class="metric-key">Failed Checks</dt>
+                  <dd class="metric-val metric-val-pass">0</dd>
+                </div>
+                <div class="metric-row">
+                  <dt class="metric-key">Validator</dt>
+                  <dd class="metric-val">veraPDF 1.30.4 (ua1 profile)</dd>
+                </div>
+                <div class="metric-row">
+                  <dt class="metric-key">Processing</dt>
+                  <dd class="metric-val">100% Local Offline</dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Regulatory Deadlines & Applicable Entities -->
+    <section id="standards" class="section-surface" aria-labelledby="standards-heading">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="standards-heading" class="section-title">Statutory Deadlines and Scope</h2>
+        </div>
+
+        <div class="standards-grid">
+          <article class="statute-card">
+            <span class="statute-tag">28 CFR Part 35</span>
+            <h3 class="statute-title">US ADA Title II</h3>
+            <p class="statute-body">
+              April 26, 2027 compliance deadline for state and local governments, public
+              universities, and school districts serving 50,000+ residents (April 2028 for smaller
+              entities).
+            </p>
+          </article>
+
+          <article class="statute-card">
+            <span class="statute-tag">Directive (EU) 2019/882</span>
+            <h3 class="statute-title">European Accessibility Act (EAA)</h3>
+            <p class="statute-body">
+              In force since June 28, 2025 across EU member states, with active regulatory audits
+              covering banking, e-commerce, and public customer PDFs.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Offline Remediation vs Cloud Auto-Tagging Comparison -->
+    <section id="verification" class="section-paper" aria-labelledby="verification-heading">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="verification-heading" class="section-title">Why Offline Manual + Scripted QA</h2>
+          <p class="section-sub">
+            Cloud auto-taggers upload sensitive records externally while leaving broken table
+            headers, reading order defects, and font map failures.
+          </p>
+        </div>
+
+        <div class="table-frame">
+          <table class="comparison-table">
+            <thead>
+              <tr>
+                <th scope="col">Criteria</th>
+                <th scope="col">Typical US Agency</th>
+                <th scope="col">Cloud Auto-Tag Tools</th>
+                <th scope="col" class="col-valer">Valer Labs Offline Desk</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Pricing</th>
+                <td>$12 to $25 per page</td>
+                <td>Subscription + manual rework</td>
+                <td class="col-valer">$5 to $9 per page or $150 starter pack</td>
+              </tr>
+              <tr>
+                <th scope="row">Privacy boundary</th>
+                <td>External vendor portals</td>
+                <td>Cloud document ingestion</td>
+                <td class="col-valer">Offline local hardware, files purged 7 days after delivery</td>
+              </tr>
+              <tr>
+                <th scope="row">Acceptance proof</th>
+                <td>Summary letter</td>
+                <td>Heuristic tag injection</td>
+                <td class="col-valer">veraPDF 1.30.4 zero-error report + reading order QA</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p class="audit-tool-note">
+          Inspect your own PDFs locally first with our open-source CLI and MCP tool:
+          <a
+            class="inline-link"
+            href="https://github.com/valerlabs/pdfua-audit"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            github.com/valerlabs/pdfua-audit
+          </a>
+        </p>
+      </div>
+    </section>
+
+    <!-- Transparent Fixed Pricing -->
+    <section id="pricing" class="section-surface" aria-labelledby="pricing-heading">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="pricing-heading" class="section-title">Transparent Remediation Pricing</h2>
+        </div>
+
+        <div class="pricing-grid">
+          <article class="price-card price-card-primary">
+            <div class="price-card-body">
+              <h3 class="price-tier">Starter Pack</h3>
+              <p class="price-figure">$150</p>
+              <p class="price-desc">
+                Up to 20 pages, 48-hour delivery, and a full veraPDF 1.30.4 pass report.
+              </p>
+            </div>
+            <a
+              class="btn-primary"
+              href="https://buy.stripe.com/14AeVegpL3nL1t1cyPeAg01"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Order Starter Pack ($150)
+            </a>
+          </article>
+
+          <article class="price-card">
+            <div class="price-card-body">
+              <h3 class="price-tier">Standard Pack</h3>
+              <p class="price-figure">$350</p>
+              <p class="price-desc">
+                Up to 50 pages including complex tables and multi-column layouts, via invoice or
+                Stripe link.
+              </p>
+            </div>
+            <a
+              class="btn-secondary"
+              href="mailto:work@valerlabs.com?subject=PDF/UA%20Standard%20Pack%20(50%20Pages)"
+            >
+              Request Standard Pack
+            </a>
+          </article>
+
+          <article class="price-card">
+            <div class="price-card-body">
+              <h3 class="price-tier">Agency White-Label</h3>
+              <p class="price-figure">$5 to $9 / page</p>
+              <p class="price-desc">
+                Simple text at $5/page, complex tables and charts at $9/page, with a free 1-page
+                verification test first.
+              </p>
+            </div>
+            <a
+              class="btn-secondary"
+              href="mailto:work@valerlabs.com?subject=Agency%20White-Label%20PDF/UA%20Inquiry"
+            >
+              Request Agency Rates
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-meta">
+        <span>&copy; 2026 Valer Labs.</span>
+        <a class="inline-link" href="mailto:work@valerlabs.com">work@valerlabs.com</a>
+      </div>
+
+      <nav aria-label="Legal and order documentation">
+        <ul class="footer-legal-list">
+          <li><a class="footer-link" href="./terms.html">Terms of Service</a></li>
+          <li><a class="footer-link" href="./refund.html">14-Day Refund Policy</a></li>
+          <li><a class="footer-link" href="./privacy.html">Offline Privacy Policy</a></li>
+          <li><a class="footer-link" href="./order-confirmed.html">Order Instructions</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      "use strict";
+
+      var grid = document.getElementById("audit-diff-grid");
+      var paneBefore = document.getElementById("pane-before");
+      var paneAfter = document.getElementById("pane-after");
+      var tabs = document.querySelectorAll("[data-diff-view]");
+
+      function setDiffView(mode) {
+        tabs.forEach(function (btn) {
+          var active = btn.getAttribute("data-diff-view") === mode;
+          btn.setAttribute("aria-pressed", active ? "true" : "false");
+        });
+
+        if (mode === "before") {
+          grid.classList.add("is-single");
+          paneBefore.hidden = false;
+          paneAfter.hidden = true;
+        } else if (mode === "after") {
+          grid.classList.add("is-single");
+          paneBefore.hidden = true;
+          paneAfter.hidden = false;
+        } else {
+          grid.classList.remove("is-single");
+          paneBefore.hidden = false;
+          paneAfter.hidden = false;
+        }
+      }
+
+      tabs.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          setDiffView(btn.getAttribute("data-diff-view"));
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

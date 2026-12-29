@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="referrer" content="no-referrer" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Order Confirmed and File Submission | Valer Labs</title>
+  <meta
+    name="description"
+    content="Next steps to submit your source PDF documents to Valer Labs after completing Stripe checkout."
+  />
+  <script>
+    (function () {
+      "use strict";
+      if (window.history && typeof window.history.replaceState === "function") {
+        if (window.location.search || window.location.hash) {
+          window.history.replaceState(null, document.title, window.location.pathname);
+        }
+      }
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@500;600;700&amp;display=swap"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="./index.html" class="brand-lockup">
+        <span class="brand-name">Valer Labs</span>
+        <span class="brand-desk">PDF/UA Compliance Desk</span>
+      </a>
+
+      <div class="header-actions">
+        <nav aria-label="Primary navigation">
+          <ul class="nav-list">
+            <li><a class="nav-link" href="./index.html#verification">Verification</a></li>
+            <li><a class="nav-link" href="./index.html#standards">Standards</a></li>
+            <li><a class="nav-link" href="./index.html#pricing">Pricing</a></li>
+            <li>
+              <a
+                class="nav-link"
+                href="https://github.com/valerlabs/pdfua-audit"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Free Audit Tool
+              </a>
+            </li>
+          </ul>
+        </nav>
+
+        <a
+          class="btn-primary btn-compact"
+          href="mailto:work@valerlabs.com?subject=PDF/UA%20Order%20File%20Submission"
+        >
+          Email Source PDFs
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero-section" aria-labelledby="confirmed-heading">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1 id="confirmed-heading" class="hero-title">
+            Order confirmed. Send your PDF files to start remediation.
+          </h1>
+          <p class="hero-lead">
+            Your Stripe payment is complete. Next, email your source PDF documents (or a secure
+            file transfer link) to work@valerlabs.com and include the email address used at
+            checkout.
+          </p>
+
+          <div class="hero-cta-group">
+            <a
+              class="btn-primary"
+              href="mailto:work@valerlabs.com?subject=PDF/UA%20Order%20File%20Submission&amp;body=Stripe%20checkout%20email%3A%20%0APage%20count%3A%20%0ASecure%20download%20link%20(if%20not%20attached)%3A%20%0ADestruction%20preference%20(7-day%20default%20or%20immediate)%3A%20"
+            >
+              Send Files to work@valerlabs.com
+            </a>
+            <a class="btn-secondary" href="./index.html">
+              Return to Compliance Desk
+            </a>
+          </div>
+
+          <p class="hero-microcopy">
+            URL query parameters were cleared automatically in your browser to prevent session
+            leakage. We confirm receipt within 2 hours and deliver your remediated PDF plus
+            veraPDF 1.30.4 pass report within 48 hours.
+          </p>
+        </div>
+
+        <div class="audit-sheet" aria-label="Order intake and delivery schedule">
+          <div class="audit-sheet-bar">
+            <span class="audit-sheet-title">Order Intake Checklist</span>
+          </div>
+          <div class="status-strip status-strip-pass">
+            <span>Payment Status: Completed</span>
+            <span>Awaiting Source PDFs</span>
+          </div>
+          <dl class="pass-metrics">
+            <div class="metric-row">
+              <dt class="metric-key">Submission Email</dt>
+              <dd class="metric-val">work@valerlabs.com</dd>
+            </div>
+            <div class="metric-row">
+              <dt class="metric-key">Required Identifier</dt>
+              <dd class="metric-val">Your Stripe payment email address</dd>
+            </div>
+            <div class="metric-row">
+              <dt class="metric-key">Intake Confirmation</dt>
+              <dd class="metric-val metric-val-pass">Within 2 hours</dd>
+            </div>
+            <div class="metric-row">
+              <dt class="metric-key">Remediation Turnaround</dt>
+              <dd class="metric-val metric-val-pass">Within 48 hours (up to 20 pages)</dd>
+            </div>
+            <div class="metric-row">
+              <dt class="metric-key">Return Package</dt>
+              <dd class="metric-val">PDF/UA-1 file + veraPDF 1.30.4 report</dd>
+            </div>
+            <div class="metric-row">
+              <dt class="metric-key">File Purge Policy</dt>
+              <dd class="metric-val">7 days post-delivery (or immediate)</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-surface" aria-labelledby="steps-heading">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="steps-heading" class="section-title">How Your Order Proceeds</h2>
+        </div>
+
+        <div class="pricing-grid">
+          <article class="price-card price-card-primary">
+            <div class="price-card-body">
+              <h3 class="price-tier">Step 1: Send Your PDF</h3>
+              <p class="price-desc">
+                Email your unlocked source PDF (or a password-protected cloud storage link for
+                large files) to work@valerlabs.com, noting the email address entered on Stripe.
+              </p>
+            </div>
+          </article>
+
+          <article class="price-card">
+            <div class="price-card-body">
+              <h3 class="price-tier">Step 2: 2-Hour Confirmation</h3>
+              <p class="price-desc">
+                Our team checks page counts and font integrity on offline hardware, then replies
+                within 2 hours confirming file intake and your scheduled delivery window.
+              </p>
+            </div>
+          </article>
+
+          <article class="price-card">
+            <div class="price-card-body">
+              <h3 class="price-tier">Step 3: 48-Hour Delivery</h3>
+              <p class="price-desc">
+                Within 48 hours, we return your remediated ISO 14289-1 (PDF/UA-1) and WCAG 2.1 AA
+                compliant PDF together with its official veraPDF 1.30.4 zero-error report.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-meta">
+        <span>&copy; 2026 Valer Labs.</span>
+        <a class="inline-link" href="mailto:work@valerlabs.com">work@valerlabs.com</a>
+      </div>
+
+      <nav aria-label="Legal and order documentation">
+        <ul class="footer-legal-list">
+          <li><a class="footer-link" href="./terms.html">Terms of Service</a></li>
+          <li><a class="footer-link" href="./refund.html">14-Day Refund Policy</a></li>
+          <li><a class="footer-link" href="./privacy.html">Offline Privacy Policy</a></li>
+          <li><a class="footer-link" href="./order-confirmed.html" aria-current="page">Order Instructions</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
