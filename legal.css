@@ -1,149 +1,142 @@
-/* Legal subpages architectural compatibility stylesheet */
+/* Legal subpages dark slate compliance compatibility stylesheet */
+body {
+  background-color: var(--bg, #090D12);
+  color: var(--ink, #F1F5F9);
+  font-family: var(--font-body, "IBM Plex Sans", "Segoe UI", system-ui, sans-serif);
+  margin: 0;
+}
+.site-header {
+  border-bottom: 1px solid var(--line, rgba(241, 245, 249, 0.11));
+  background: rgba(9, 13, 18, 0.94);
+}
 .header-inner {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 24px;
-  min-height: 68px;
+  min-height: 66px;
 }
-
 .brand-lockup {
   display: inline-flex;
   align-items: baseline;
   gap: 10px;
 }
-
 .brand-name {
-  font-family: var(--font-display, "Cormorant Garamond", Georgia, serif);
-  font-size: 1.35rem;
+  font-family: var(--font-display, "Barlow Condensed", sans-serif);
+  font-size: 1.4rem;
   font-weight: 700;
-  color: var(--ink, #141413);
+  letter-spacing: 0.04em;
+  color: var(--ink, #F1F5F9);
+  text-transform: uppercase;
 }
-
 .brand-desk {
   font-size: 0.85rem;
-  color: var(--ink-muted, #625F57);
+  color: var(--ink-muted, #8494A7);
 }
-
 .header-actions {
   display: flex;
   align-items: center;
   gap: 24px;
 }
-
 .header-actions .nav-list {
   display: flex;
   align-items: center;
   gap: 20px;
 }
-
 .header-actions .nav-link {
   font-size: 0.875rem;
   font-weight: 500;
-  color: var(--ink-secondary, #3A3B3D);
+  color: var(--ink-secondary, #B6C2CF);
   white-space: nowrap;
 }
-
 .header-actions .nav-link:hover {
-  color: var(--ink, #141413);
+  color: var(--ink, #F1F5F9);
 }
-
 .header-actions .btn-primary {
   display: inline-flex;
   align-items: center;
   padding: 10px 18px;
-  background-color: var(--accent, #123C34);
-  color: var(--on-accent, #F7F7F7);
+  background-color: var(--emerald, #0F766E);
+  color: #FFFFFF;
   font-size: 0.875rem;
   font-weight: 600;
   white-space: nowrap;
 }
-
 .header-actions .btn-primary:hover {
-  background-color: var(--accent-hover, #0C2B25);
+  background-color: var(--emerald-hover, #0D645D);
 }
-
 .section-surface {
   padding: 56px 0 72px;
-  border-bottom: 1px solid var(--rule-soft, rgba(20, 20, 19, 0.16));
+  border-bottom: 1px solid var(--line, rgba(241, 245, 249, 0.11));
 }
-
 .section-head {
-  max-width: 740px;
+  max-width: 760px;
   margin-bottom: 32px;
 }
-
 .section-head h1,
 .section-head .section-title {
-  font-family: var(--font-display, "Cormorant Garamond", Georgia, serif);
-  font-size: clamp(2rem, 3.2vw, 3rem);
-  font-weight: 600;
-  line-height: 1.1;
+  font-family: var(--font-display, "Barlow Condensed", sans-serif);
+  font-size: clamp(2.1rem, 3.6vw, 3.2rem);
+  font-weight: 700;
+  line-height: 1.05;
   margin-bottom: 12px;
+  color: var(--ink, #F1F5F9);
 }
-
 .section-sub {
-  color: var(--ink-secondary, #3F3D38);
+  color: var(--ink-secondary, #B6C2CF);
   font-size: 1rem;
   line-height: 1.6;
 }
-
 .audit-sheet {
-  border: 1px solid var(--rule, #141413);
-  background: var(--surface, #FAF8F4);
+  border: 1px solid var(--line-strong, rgba(241, 245, 249, 0.22));
+  background: var(--panel, #10161F);
   margin-bottom: 32px;
 }
-
 .audit-sheet-bar {
   padding: 14px 20px;
-  background: var(--ink, #141413);
-  color: var(--on-accent, #F6F4EE);
-  font-size: 0.875rem;
-  font-weight: 600;
+  background: var(--panel-raised, #161F2B);
+  color: var(--emerald-text, #34D399);
+  font-family: var(--font-mono, "JetBrains Mono", monospace);
+  font-size: 0.85rem;
+  font-weight: 500;
 }
-
 .pass-metrics {
   display: grid;
   grid-template-columns: 1fr;
 }
-
 .metric-row {
   display: flex;
   justify-content: space-between;
   gap: 20px;
   padding: 14px 20px;
-  border-top: 1px solid var(--rule-soft, rgba(20, 20, 19, 0.16));
+  border-top: 1px solid var(--line, rgba(241, 245, 249, 0.11));
 }
-
 .metric-key {
   font-weight: 600;
-  color: var(--ink, #141413);
+  color: var(--ink, #F1F5F9);
 }
-
 .metric-val {
-  color: var(--ink-secondary, #3F3D38);
+  color: var(--ink-secondary, #B6C2CF);
   text-align: right;
 }
-
 .legal-grid,
 .policy-list {
   display: grid;
   gap: 24px;
   max-width: 820px;
 }
-
 .legal-grid h2,
 .policy-list h2,
 .section-surface h2 {
-  font-family: var(--font-display, "Cormorant Garamond", Georgia, serif);
-  font-size: 1.55rem;
-  font-weight: 600;
+  font-family: var(--font-display, "Barlow Condensed", sans-serif);
+  font-size: 1.65rem;
+  font-weight: 700;
   margin-bottom: 8px;
+  color: var(--ink, #F1F5F9);
 }
-
 .legal-grid p,
 .policy-list p,
 .section-surface p {
-  color: var(--ink-secondary, #3F3D38);
+  color: var(--ink-secondary, #B6C2CF);
   line-height: 1.65;
 }
