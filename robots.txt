@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pdfua-valerlabs.vercel.app/sitemap.xml
