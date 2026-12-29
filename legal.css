@@ -1,0 +1,117 @@
+/* Legal subpages architectural compatibility stylesheet */
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  min-height: 68px;
+}
+
+.brand-lockup {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 10px;
+}
+
+.brand-name {
+  font-family: var(--font-display, "Cormorant Garamond", Georgia, serif);
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--ink, #141413);
+}
+
+.brand-desk {
+  font-size: 0.85rem;
+  color: var(--ink-muted, #625F57);
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.section-surface {
+  padding: 56px 0 72px;
+  border-bottom: 1px solid var(--rule-soft, rgba(20, 20, 19, 0.16));
+}
+
+.section-head {
+  max-width: 740px;
+  margin-bottom: 32px;
+}
+
+.section-head h1,
+.section-head .section-title {
+  font-family: var(--font-display, "Cormorant Garamond", Georgia, serif);
+  font-size: clamp(2rem, 3.2vw, 3rem);
+  font-weight: 600;
+  line-height: 1.1;
+  margin-bottom: 12px;
+}
+
+.section-sub {
+  color: var(--ink-secondary, #3F3D38);
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.audit-sheet {
+  border: 1px solid var(--rule, #141413);
+  background: var(--surface, #FAF8F4);
+  margin-bottom: 32px;
+}
+
+.audit-sheet-bar {
+  padding: 14px 20px;
+  background: var(--ink, #141413);
+  color: var(--on-accent, #F6F4EE);
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.pass-metrics {
+  display: grid;
+  grid-template-columns: 1fr;
+}
+
+.metric-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 14px 20px;
+  border-top: 1px solid var(--rule-soft, rgba(20, 20, 19, 0.16));
+}
+
+.metric-key {
+  font-weight: 600;
+  color: var(--ink, #141413);
+}
+
+.metric-val {
+  color: var(--ink-secondary, #3F3D38);
+  text-align: right;
+}
+
+.legal-grid,
+.policy-list {
+  display: grid;
+  gap: 24px;
+  max-width: 820px;
+}
+
+.legal-grid h2,
+.policy-list h2,
+.section-surface h2 {
+  font-family: var(--font-display, "Cormorant Garamond", Georgia, serif);
+  font-size: 1.55rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.legal-grid p,
+.policy-list p,
+.section-surface p {
+  color: var(--ink-secondary, #3F3D38);
+  line-height: 1.65;
+}
