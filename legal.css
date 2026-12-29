@@ -28,7 +28,39 @@
 .header-actions {
   display: flex;
   align-items: center;
+  gap: 24px;
+}
+
+.header-actions .nav-list {
+  display: flex;
+  align-items: center;
   gap: 20px;
+}
+
+.header-actions .nav-link {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--ink-secondary, #3A3B3D);
+  white-space: nowrap;
+}
+
+.header-actions .nav-link:hover {
+  color: var(--ink, #141413);
+}
+
+.header-actions .btn-primary {
+  display: inline-flex;
+  align-items: center;
+  padding: 10px 18px;
+  background-color: var(--accent, #123C34);
+  color: var(--on-accent, #F7F7F7);
+  font-size: 0.875rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.header-actions .btn-primary:hover {
+  background-color: var(--accent-hover, #0C2B25);
 }
 
 .section-surface {
